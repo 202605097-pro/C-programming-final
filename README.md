@@ -1,126 +1,124 @@
- Title:Korean Vocabulary Learning System.
-
-Name: Bibek Muktan(individual)
-
 # The Korean Vocabulary Learning System
 
+Name: Bibek Muktan  
+Project Type: Individual Project
+
 ## 1. Project Title
+
 **The Korean Vocabulary Learning System**
 
 ## 2. Project Purpose
-The Korean Vocabulary Learning System is a simple console-based C programming project designed to help users learn and practice Korean vocabulary.
 
-This program allows users to save Korean words along with their English and Nepali meanings. Users can view all saved vocabulary, search for specific Korean words, and test their knowledge through a vocabulary quiz.
+The Korean Vocabulary Learning System is a simple console-based project developed using the C programming language. I created this program to help beginners learn and practice Korean vocabulary in an easy way.
 
-The main purpose of this project is to make Korean language learning easier, more organized, and more effective, especially for beginners.
+With this program, users can add Korean words together with their English and Nepali meanings. They can also view all the words they have saved, search for a particular Korean word, and take a short quiz to check how much they have learned.
+
+The main goal of this project is to make learning Korean vocabulary easier, more organized, and more enjoyable.
 
 ## 3. Main Features
 
 ### 1. Add New Vocabulary
-Users can enter a new Korean word along with its English and Nepali meanings. The program saves the information in an array of structures.
+
+Users can add a new Korean word by entering its English and Nepali meanings. The program stores all three meanings together using an array of structures.
 
 ### 2. View All Vocabulary
-Users can display all vocabulary words that have been added during the current program session. Each word is displayed with its Korean, English, and Nepali meanings.
+
+This feature allows users to see all the vocabulary they have added. Each word is displayed with its Korean, English, and Nepali meanings.
 
 ### 3. Search Vocabulary
-Users can search for a specific Korean word. If the word exists in the vocabulary list, the program displays its English and Nepali meanings. Otherwise, it displays a message saying that the word was not found.
+
+Users can search for a Korean word they want to find. If the word is already saved, the program shows its English and Nepali meanings. If the word is not in the list, the program displays a message saying that it was not found.
 
 ### 4. Start Vocabulary Quiz
-Users can take a quiz to test their Korean vocabulary knowledge. The program displays Korean words and asks users to enter their English meanings. It checks the answers and calculates the final score.
+
+This feature helps users test their Korean vocabulary knowledge. The program shows a Korean word and asks the user to enter its English meaning. After checking the answers, it calculates and displays the final score.
 
 ### 5. Exit
-Users can exit the program by selecting the exit option from the main menu.
+
+Users can choose the exit option when they finish using the program.
 
 ## 4. C Programming Concepts Used
 
-This project uses the following C programming concepts:
+While developing this project, I used several basic concepts of C programming:
 
-- **Variables:** Used to store user choices, vocabulary counts, quiz scores, and other values.
-- **Data Types:** Used `int`, `char`, and `struct` to store different types of information.
-- **Operators:** Used arithmetic, comparison, and assignment operators.
-- **Input and Output:** Used `printf()` and `fgets()` to display information and receive user input.
-- **Conditional Statements:** Used `if`, `else if`, and `else` to make decisions.
-- **Switch Statement:** Used `switch-case` to control the main menu options.
-- **Loops:** Used `for` loops to display, search, and quiz vocabulary, and a `do-while` loop to repeat the main menu.
+- **Variables:** Used to store user choices, the number of vocabulary words, quiz scores, and other information.
+- **Data Types:** Used `int`, `char`, and `struct` to store different kinds of data.
+- **Operators:** Used arithmetic, comparison, and assignment operators in different parts of the program.
+- **Input and Output:** Used `printf()` to display messages and `fgets()` to receive text from users.
+- **Conditional Statements:** Used `if`, `else if`, and `else` to make decisions based on user input.
+- **Switch Statement:** Used `switch-case` to manage the different options in the main menu.
+- **Loops:** Used `for` loops to display, search, and quiz vocabulary. A `do-while` loop is used to keep the main menu running.
 - **Arrays:** Used an array to store up to 100 vocabulary records.
-- **Strings:** Used character arrays and string functions such as `strcmp()` and `strcspn()`.
-- **Structures:** Used `struct Vocabulary` to store Korean, English, and Nepali meanings together.
-- **User-Defined Functions:** Created separate functions to organize the program and perform different tasks.
+- **Strings:** Used character arrays to store words and string functions such as `strcmp()` and `strcspn()`.
+- **Structures:** Used `struct Vocabulary` to keep Korean, English, and Nepali meanings together in one record.
+- **User-Defined Functions:** Divided the program into separate functions to make the code easier to organize and understand.
 
 ## 5. Program Structure
 
-The program is divided into the following functions:
+To make the program easier to manage, I divided it into several functions. Each function has its own responsibility.
 
-1. `readText()` – Reads text input safely and removes the newline character.
-2. `addVocabulary()` – Adds new Korean vocabulary.
-3. `viewVocabulary()` – Displays all saved vocabulary.
-4. `searchVocabulary()` – Searches for a Korean word.
-5. `startQuiz()` – Conducts the vocabulary quiz and calculates the score.
-6. `main()` – Displays the main menu and controls the entire program.
+1. `readText()` – Takes text input from the user and removes the newline character.
+2. `addVocabulary()` – Allows users to add new Korean vocabulary with its meanings.
+3. `viewVocabulary()` – Displays all the vocabulary saved in the program.
+4. `searchVocabulary()` – Finds a Korean word and displays its meanings.
+5. `startQuiz()` – Runs the vocabulary quiz and calculates the user's score.
+6. `main()` – Displays the main menu and controls the overall program.
 
 ## 6. How to Run the Program
 
-1. Install a C compiler such as GCC or use Visual Studio.
+To run this program, follow these steps:
+
+1. Install a C compiler, such as GCC, or use an IDE that supports C programming.
 2. Open the C source code file.
 3. Compile the program.
 4. Run the compiled program.
-5. Select an option from the main menu.
-6. Follow the instructions displayed on the screen.
+5. Choose an option from the main menu.
+6. Follow the instructions shown on the screen.
 
-### Compilation Command
+**Compilation Command:**
 
 `gcc main.c -o korean_vocabulary`
 
-### Execution Command
+**Execution Command:**
 
 `./korean_vocabulary`
 
 ## 7. Storage and Limitations
 
-The program can store up to 100 vocabulary records during one running session. The vocabulary is stored in an array of structures.
+In this project, I used an array of structures to store up to 100 vocabulary records. Users can add and use vocabulary while the program is running.
 
-The program does not use file handling or a database. Therefore, all added vocabulary is lost when the program is closed.
+However, this program does not use file handling or a database. This means that the vocabulary is stored only temporarily and will be lost when the program is closed. Users need to enter the words again when they start a new session.
 
 ## 8. Challenges and Solutions
 
+During the development of this project, I faced a few challenges. I solved them by using different C programming concepts.
+
 **Challenge 1: Managing Multiple Meanings**
 
-It was necessary to store Korean, English, and Nepali meanings together.
+I needed a way to store Korean words together with their English and Nepali meanings.
 
-**Solution:** A structure was used to organize the three meanings into one vocabulary record.
+**Solution:** I used a structure called `struct Vocabulary` so that all three meanings could be stored together as one record.
 
 **Challenge 2: Searching for Vocabulary**
 
-Finding a specific Korean word from the vocabulary list required comparing strings.
+Finding a particular Korean word from the saved list was another challenge.
 
-**Solution:** The `strcmp()` function was used to compare the entered word with the saved Korean words.
+**Solution:** I used the `strcmp()` function to compare the word entered by the user with the words already stored in the program.
 
 **Challenge 3: Managing User Input**
 
-Reading text input correctly was important for words containing spaces.
+I needed to make sure that the program could read complete text, including words or meanings containing spaces.
 
-**Solution:** The `fgets()` function was used to read text input, and `strcspn()` was used to remove the newline character.
+**Solution:** I used `fgets()` to receive text input and `strcspn()` to remove the newline character.
 
 **Challenge 4: Calculating Quiz Results**
 
-The program needed to check answers and calculate the user's score.
+The program needed to check whether the user's answers were correct and calculate the final score.
 
-**Solution:** Conditional statements and a score variable were used to count correct answers and display the final result.
+**Solution:** I used conditional statements to check the answers and a score variable to count the correct responses.
 
 ## 9. AI Tools Usage
 
-ChatGPT was used to assist with project planning, understanding C programming concepts, organizing program functions, debugging, and preparing project documentation.
+I used ChatGPT as a supporting tool while working on this project. It helped me plan the project, understand C programming concepts, organize the functions, find and fix possible errors, and prepare the project documentation.
 
-The generated code was reviewed and tested to understand how each part of the program works.
-
-## 10. Conclusion and Reflection
-
-The Korean Vocabulary Learning System helped demonstrate the practical use of fundamental C programming concepts.
-
-Through this project, I gained experience using variables, arrays, structures, strings, conditional statements, loops, and user-defined functions.
-
-I also learned how to organize a program into smaller functions, handle user input, search for information, and calculate quiz scores.
-
-This project improved my understanding of C programming and showed how programming can be used to develop a simple educational application.
-
-In the future, the program could be improved by adding file storage, random quizzes, and more advanced learning features.
+I also reviewed and tested the code so that I could better understand how the program works and what each function does.
