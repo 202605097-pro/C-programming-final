@@ -1,18 +1,24 @@
- Korean Vocabulary Learning System
+ Title:Korean Vocabulary Learning System.
+
+Name: Bibek Muktan(individual)
+
 
 ## C Programming Final Project
 
-### Project Purpose
+#Project Purpose:
+
 The Korean Vocabulary Learning System is a simple console-based program that helps users learn Korean words by saving each word with its English and Nepali meanings. Users can view their vocabulary, search for a word, and take a short quiz.
 
-### Main Features
+# Main Features:
+
 1. Add new Korean vocabulary with English and Nepali meanings.
 2. View all vocabulary entered during the current session.
 3. Search for a Korean word.
 4. Take a quiz by entering the English meaning of each Korean word.
 5. See the quiz score, correct answers, and wrong answers.
 
-### Programming Topics Used
+# Programming Topics Used:
+
 This project is written using the C programming topics covered in the course:
 
 - Basic C language syntax
@@ -26,10 +32,11 @@ This project is written using the C programming topics covered in the course:
 - Pointers (the `int *count` parameter)
 - Structures (`struct Vocabulary`)
 
-### Files
+#Files:
 - `main.c` - Complete C source code.
 
-### How to Use
+#How to Use:
+
 1. Run the program.
 2. Choose `1` to add a Korean word, its English meaning, and its Nepali meaning.
 3. Choose `2` to view all vocabulary.
@@ -37,7 +44,8 @@ This project is written using the C programming topics covered in the course:
 5. Choose `4` to start the vocabulary quiz.
 6. Choose `5` to exit.
 
-### Current Limitation
+#Current Limitation:
+
 Vocabulary is stored in memory while the program is running. The list is cleared when the program exits. Permanent file storage is not included in this version.
 
 ### Notes
