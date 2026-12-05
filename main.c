@@ -1,3 +1,4 @@
+
 #include <stdio.h>
 #include <string.h>
 
@@ -33,6 +34,7 @@ void addVocabulary(struct Vocabulary words[], int *count) {
     readText(words[*count].nepali, TEXT_SIZE);
 
     (*count)++;
+
     printf("\nVocabulary added successfully!\n");
 }
 
@@ -74,6 +76,7 @@ void searchVocabulary(struct Vocabulary words[], int count) {
             printf("Korean : %s\n", words[i].korean);
             printf("English: %s\n", words[i].english);
             printf("Nepali : %s\n", words[i].nepali);
+
             found = 1;
             break;
         }
@@ -101,6 +104,7 @@ void startQuiz(struct Vocabulary words[], int count) {
     for (i = 0; i < count; i++) {
         printf("\nQuestion %d: What does \"%s\" mean?\n",
                i + 1, words[i].korean);
+
         printf("Your answer: ");
         readText(answer, TEXT_SIZE);
 
@@ -108,7 +112,8 @@ void startQuiz(struct Vocabulary words[], int count) {
             printf("Correct!\n");
             score++;
         } else {
-            printf("Incorrect. Correct answer: %s\n", words[i].english);
+            printf("Incorrect. Correct answer: %s\n",
+                   words[i].english);
         }
     }
 
@@ -127,6 +132,7 @@ void startQuiz(struct Vocabulary words[], int count) {
     }
 }
 
+/* Main function */
 int main(void) {
     struct Vocabulary words[MAX_WORDS];
     int count = 0;
@@ -155,21 +161,27 @@ int main(void) {
             case 1:
                 addVocabulary(words, &count);
                 break;
+
             case 2:
                 viewVocabulary(words, count);
                 break;
+
             case 3:
                 searchVocabulary(words, count);
                 break;
+
             case 4:
                 startQuiz(words, count);
                 break;
+
             case 5:
                 printf("\nThank you for using Korean Vocabulary System!\n");
                 break;
+
             default:
                 printf("\nInvalid choice. Please enter a number from 1 to 5.\n");
         }
+
     } while (choice != 5);
 
     return 0;
